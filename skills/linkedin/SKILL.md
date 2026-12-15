@@ -9,7 +9,7 @@ description: >-
   ANY LinkedIn request: "write a post", "hook options", "comment on this",
   "reply to these comments", "optimize my profile", "plan my week", "humanize
   this", "does this sound like AI", "carousel", "repurpose this video", "DM
-  this person", "triage my inbox", "what's working", or "/linkedin <mode>".
+  this person", "triage my inbox", "what's working", or "/linkedin post" (or any mode name).
 ---
 
 # LinkedIn
@@ -34,7 +34,7 @@ Paths are relative to this skill's folder. Read ONLY the mode file you need.
 | inbox | triage DMs and connection requests | `modes/inbox.md` |
 | audit | post-mortem on published posts / analytics | `modes/audit.md` |
 
-`/linkedin <mode> <input>` picks the mode directly. If the mode is unclear, ask
+`/linkedin MODE INPUT` (e.g. `/linkedin post my idea`) picks the mode directly. If the mode is unclear, ask
 one short question.
 
 ## Shared files
@@ -43,7 +43,7 @@ one short question.
 - `data/rubric.json`: 12-part profile rubric (profile).
 - `scripts/humanize.py`, `scripts/detect.py`, `scripts/slop.json`: the
   humanizer. Run them with this skill folder's absolute path, e.g.
-  `python3 <skill-dir>/scripts/detect.py draft.txt`.
+  `python3 SKILL_DIR/scripts/detect.py draft.txt`.
 - User state in `~/.claude/linkedin/`: `voice.md` (their voice, read before
   writing anything), `log.md` (post history), `plan.md` (current plan).
 

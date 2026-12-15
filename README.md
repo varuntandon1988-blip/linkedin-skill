@@ -27,7 +27,7 @@ Every mode reads it.
 
 ## Use
 
-`/linkedin <mode> <input>`, or just ask ("comment on this", "plan my week").
+`/linkedin MODE INPUT` (e.g. `/linkedin post my idea`), or just ask ("comment on this", "plan my week").
 
 | mode | what it does |
 | --- | --- |
