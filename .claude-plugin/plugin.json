@@ -1,0 +1,8 @@
+{
+  "name": "linkedin",
+  "description": "One Claude skill that runs a LinkedIn account: posts, comments, replies, profile score, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer. Merged from Jake Schincariol's linkedin-agent-skill.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": "https://github.com/varuntandon1988-blip/linkedin-skill",
+  "keywords": ["linkedin", "content", "writing", "humanizer"]
+}

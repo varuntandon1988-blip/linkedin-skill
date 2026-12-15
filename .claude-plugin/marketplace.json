@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "linkedin-skill",
+  "description": "A single LinkedIn skill for Claude",
+  "owner": { "name": "varuntandon1988-blip" },
+  "plugins": [
+    {
+      "name": "linkedin",
+      "description": "One skill, eleven modes, for running a LinkedIn account.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
